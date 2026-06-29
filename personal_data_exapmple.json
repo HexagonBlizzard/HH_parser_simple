@@ -1,0 +1,16 @@
+{
+    "client_id": "",
+    "client_secret": "",
+    "llm_token": "",
+    "hh_app_token": "",
+    "init_prompt_approver_agent": "",
+    "init_prompt_letter_writer_agent": "",
+    "current_areas": [],
+    "current_search_roles": [],
+    "letter_types": ["Short"],
+    "vacancy_parse_reasons": ["Train", "Analyze"],
+    "auto_browser_opening": true,
+    "auto_letter": false,
+    "time_restriction": false,
+    "email": ""
+}
